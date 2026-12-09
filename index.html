@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <!--
     Name:       Joseph Medeiros
-    Date:       December 4, 2026
+    Date:       December 8, 2026
     Assignment: Final Resume Project (Bootstrap)
+    Course:     CIS 130 Web Site Development I
     Filename:   index.html
 -->
 <html lang="en">
@@ -10,14 +11,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Joseph Medeiros | Resume</title>
+    <meta name="description" content="Resume of Joseph Medeiros, a Computer Science and Mathematics student at Ozarks Technical Community College in Springfield, Missouri, working toward quantum computing research.">
     <!-- Bootstrap 5 CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
 
-    <!-- Bootstrap navbar: anchor links to each section, collapses on phones -->
-    <nav class="navbar navbar-expand-md sticky-top" id="mainNav" aria-label="Main">
+    <!-- Bootstrap navbar: sticky to the top, links scroll to each section,
+         collapses into a menu button on phones -->
+    <nav class="navbar navbar-expand-md navbar-dark sticky-top resume-nav" id="mainNav" aria-label="Main">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#top">Joseph Medeiros</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
@@ -29,6 +32,8 @@
                     <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
                     <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
             </div>
@@ -36,9 +41,12 @@
     </nav>
 
     <!-- Header: name and tagline -->
-    <header class="text-center" id="top">
+    <header class="resume-header text-center" id="top">
         <div class="container py-5">
-            <h1>Joseph Medeiros</h1>
+            <h1 class="display-5 fw-bold">Joseph Medeiros</h1>
+            <p class="lead mb-4">Aspiring Quantum Computing Researcher</p>
+            <a href="#projects" class="btn btn-light btn-lg me-2 mb-2">See My Projects</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg mb-2">Contact Me</a>
         </div>
     </header>
 
@@ -47,39 +55,212 @@
         <!-- About Me -->
         <section id="about" class="py-5">
             <div class="container">
-                <h2>About Me</h2>
+                <h2 class="mb-4">About Me</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <p>I am a first-generation college student at Ozarks Technical Community College in Springfield, Missouri, working on two Associate degrees, one in Computer Science and one in Mathematics, with a 3.9 GPA.</p>
+                        <p>I have been teaching myself to program since I was 14, starting with C++ and Visual Basic. The first thing I made was a copy of Space Invaders. Since then I have learned Java, HTML, CSS, C#, Linux and bash, and I run my own home server.</p>
+                        <p>After OTC I plan to transfer to Missouri State University for dual B.S. degrees in Computer Science and Physics, then go on to a PhD track in quantum computing. I want to use quantum computing to change the world and affect other people's lives.</p>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5">At a Glance</h3>
+                                <ul class="list-unstyled mb-0">
+                                    <li>Springfield, Missouri</li>
+                                    <li>A.S. Computer Science and A.S. Mathematics, expected May 2027</li>
+                                    <li>3.9 GPA</li>
+                                    <li>Co-Vice President of Leadership, Phi Theta Kappa</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
         <!-- Skills -->
-        <section id="skills" class="py-5">
+        <section id="skills" class="py-5 section-alt">
             <div class="container">
-                <h2>Skills</h2>
+                <h2 class="mb-4">Skills</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-4">
+                        <h3 class="h5">Web Development</h3>
+                        <ul class="skills-list">
+                            <li>HTML and CSS</li>
+                            <li>Bootstrap 5</li>
+                            <li>Responsive, mobile-first design with Flexbox and media queries</li>
+                            <li>TypeScript and Next.js</li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <h3 class="h5">Programming</h3>
+                        <ul class="skills-list">
+                            <li>C#</li>
+                            <li>Java</li>
+                            <li>C++ and Visual Basic</li>
+                            <li>Python</li>
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <h3 class="h5">Tools and Systems</h3>
+                        <ul class="skills-list">
+                            <li>Git and GitHub</li>
+                            <li>Linux and bash</li>
+                            <li>Docker</li>
+                            <li>Self-hosted home server with a VPN, firewall, single sign-on and monitoring</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Projects: at least two class projects, each with a live link and one
-             or two sentences -->
+        <!-- Projects: class projects, each with a live link -->
         <section id="projects" class="py-5">
             <div class="container">
-                <h2>Projects</h2>
+                <h2 class="mb-4">Projects</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <article class="card h-100 shadow-sm project-card">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Artisan Academy</h3>
+                                <p class="card-text">A multi-page website for a real client, a construction trade training academy in Springfield. I built it with HTML and my own CSS, mobile first, and planned it with the client through two interviews and a wireframe.</p>
+                                <a href="https://ozarktechwebdev.com/fall26/josephm/final/" class="btn btn-resume mt-auto">View the Artisan Academy website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="card h-100 shadow-sm project-card">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Pawfect Pet Care</h3>
+                                <p class="card-text">A single-page website for a fictional pet care business. I built it with Bootstrap 5 and used a sticky navbar, a photo carousel, a grid of service cards and an accordion for the FAQs.</p>
+                                <a href="https://ozarktechwebdev.com/fall26/josephm/pawfectpetcare/" class="btn btn-resume mt-auto">View the Pawfect Pet Care website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="card h-100 shadow-sm project-card">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">SeaBubbles Hawaii</h3>
+                                <p class="card-text">A dive company website where I built the responsive layout with CSS Flexbox. The cards go from one per row on a phone to two at 768 pixels and four at 992 pixels.</p>
+                                <a href="https://yourlocaldundee.github.io/Starter-SeaBubbles-Hawaii-Dive-in-with-Flexbox/" class="btn btn-resume mt-auto">View the SeaBubbles Hawaii website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="card h-100 shadow-sm project-card">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Ozarks Zombie Survival Guide</h3>
+                                <p class="card-text">A survival guide page written like a field manual. I practiced semantic HTML, figures with captions and grouped CSS, then published it to a live server.</p>
+                                <a href="https://yourlocaldundee.github.io/zombie-guide/" class="btn btn-resume mt-auto">View the Ozarks Zombie Survival Guide</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work experience, most recent first -->
+        <section id="experience" class="py-5 section-alt">
+            <div class="container">
+                <h2 class="mb-4">Experience</h2>
+
+                <article class="job">
+                    <h3 class="h5 mb-1">Walmart</h3>
+                    <p class="job-meta">Springfield, MO &middot; 2026 to Present</p>
+                </article>
+
+                <article class="job">
+                    <h3 class="h5 mb-1">Assembler, Loren Cook Company</h3>
+                    <p class="job-meta">Springfield, MO &middot; April 2025 to September 2026</p>
+                    <ul>
+                        <li>Built industrial fans on the Building 2 South assembly line, covering most of the fan models made in that building.</li>
+                        <li>Worked from job tickets and used blueprint books for low-volume models.</li>
+                        <li>Did quality inspection in a top-capping role.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3 class="h5 mb-1">Blow Mold Operator, Ozarks Coca-Cola</h3>
+                    <p class="job-meta">Springfield, MO &middot; April 2024 to March 2025</p>
+                    <ul>
+                        <li>Ran the blow mold machine that made the plastic bottles, including mold changes for different bottle sizes.</li>
+                        <li>Cross-trained on every machine on the line, including the labeler, the filler and the Kister packer.</li>
+                        <li>Handled changeovers and daily and weekly machine maintenance.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3 class="h5 mb-1">Skilled Laborer and Team Lead, Caruso Design and Build</h3>
+                    <p class="job-meta">Springfield, MO &middot; July 2023 to March 2024</p>
+                    <ul>
+                        <li>Remodeled houses, including homes worth over a million dollars in Missouri.</li>
+                        <li>Directed the crew on the work the owner wanted done.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3 class="h5 mb-1">Cashier, 7-Eleven</h3>
+                    <p class="job-meta">Jamestown, CA &middot; February 2021 to June 2023</p>
+                    <ul>
+                        <li>Served customers and handled the register and cash.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3 class="h5 mb-1">Barista, Starbucks</h3>
+                    <p class="job-meta">California &middot; 2019</p>
+                    <ul>
+                        <li>Made drinks and served customers at the counter.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Education and honors -->
+        <section id="education" class="py-5">
+            <div class="container">
+                <h2 class="mb-4">Education</h2>
+                <article class="job">
+                    <h3 class="h5 mb-1">Ozarks Technical Community College</h3>
+                    <p class="job-meta">Springfield, MO &middot; Expected May 2027</p>
+                    <ul>
+                        <li>Associate of Science in Computer Science and Associate of Science in Mathematics</li>
+                        <li>3.9 GPA, Provost's List (Fall 2025), Dean's List (Spring 2026)</li>
+                        <li>Maverik Scholarship</li>
+                        <li>Co-Vice President of Leadership, Phi Theta Kappa Honor Society</li>
+                    </ul>
+                </article>
+                <article class="job">
+                    <h3 class="h5 mb-1">Merced College</h3>
+                    <p class="job-meta">Merced, CA &middot; Fall 2019</p>
+                    <ul>
+                        <li>Selected for and took part in NASA Community College Aerospace Scholars</li>
+                    </ul>
+                </article>
             </div>
         </section>
 
         <!-- Contact -->
-        <section id="contact" class="py-5">
+        <section id="contact" class="py-5 section-alt">
             <div class="container">
-                <h2>Contact</h2>
+                <h2 class="mb-4">Contact</h2>
+                <ul class="list-unstyled contact-list">
+                    <li>Email: <a href="mailto:josephjohnmedeiros@gmail.com">josephjohnmedeiros@gmail.com</a></li>
+                    <li>Phone: <a href="tel:+14173008261">(417) 300-8261</a></li>
+                    <li>GitHub: <a href="https://github.com/YourLocalDundee">github.com/YourLocalDundee</a></li>
+                </ul>
             </div>
         </section>
 
     </main>
 
-    <footer class="text-center py-4">
-        <p class="mb-0">&copy; 2026 Joseph Medeiros</p>
+    <footer class="resume-footer text-center py-4">
+        <p class="mb-0">&copy; 2026 Joseph Medeiros &middot; <a href="#top">Back to top</a></p>
     </footer>
 
-    <!-- Bootstrap 5 JS bundle (navbar collapse) -->
+    <!-- Bootstrap 5 JS bundle (navbar collapse and scrollspy) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

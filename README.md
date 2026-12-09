@@ -5,6 +5,8 @@
 
 ## Description
 
-My online resume, built with Bootstrap 5 and published with GitHub Pages.
+My online resume, built with Bootstrap 5 and published with GitHub Pages. It has a sticky navbar, an About Me section, skills, four class projects with live links, work experience, education and contact information. The layout is responsive and the navbar collapses into a menu button on phones.
 
 ## Live Site
+
+https://yourlocaldundee.github.io/resume/
