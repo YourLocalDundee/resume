@@ -17,3 +17,8 @@ https://yourlocaldundee.github.io/resume/
 - [Pawfect Pet Care](https://ozarktechwebdev.com/fall26/josephm/pawfectpetcare/)
 - [SeaBubbles Hawaii](https://yourlocaldundee.github.io/Starter-SeaBubbles-Hawaii-Dive-in-with-Flexbox/)
 - [Ozarks Zombie Survival Guide](https://yourlocaldundee.github.io/zombie-guide/)
+
+## Built With
+
+- Bootstrap 5.3.3 from the CDN: a sticky navbar with scrollspy, the grid (containers, rows and responsive columns), cards and buttons
+- My own stylesheet, css/styles.css, for the theme colors and spacing
