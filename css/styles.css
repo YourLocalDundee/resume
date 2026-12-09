@@ -1,7 +1,129 @@
 /*
     Name:       Joseph Medeiros
-    Date:       December 4, 2026
+    Date:       December 8, 2026
     Assignment: Final Resume Project (Bootstrap)
     Filename:   styles.css
-    Bootstrap does the layout and components. This file adds my own styling.
+    Bootstrap does the layout and components. This file adds my own colors,
+    spacing and the small layout changes for larger screens.
 */
+
+/* ----- Theme colors (custom properties) ----- */
+
+/* Stores the site colors in one place so they can be changed in one line. */
+:root {
+    --resume-navy: #14213D;
+    --resume-gold: #B7791F;
+    --resume-light: #F4F6FA;
+}
+
+/* ----- Page defaults (element) ----- */
+
+/* Smooth scrolling for the navbar links. */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Leaves room for the sticky navbar when a link jumps to a section. */
+section {
+    scroll-margin-top: 70px;
+}
+
+/* Puts a gold line under each section heading. */
+h2 {
+    color: var(--resume-navy);
+    border-bottom: 3px solid var(--resume-gold);
+    padding: 0px 0px 6px 0px;
+}
+
+/* ----- Navbar and header (class) ----- */
+
+/* Dark navy navbar to match the header. */
+.resume-nav {
+    background-color: var(--resume-navy);
+}
+
+/* Underlines the link for the section on screen. */
+.resume-nav .nav-link.active {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Navy header with white text for the name and tagline. */
+.resume-header {
+    background-color: var(--resume-navy);
+    color: #FFFFFF;
+}
+
+/* ----- Sections and cards (class) ----- */
+
+/* Light background on every other section so they are easy to tell apart. */
+.section-alt {
+    background-color: var(--resume-light);
+}
+
+/* Gold bar on top of each project card. */
+.project-card {
+    border-top: 4px solid var(--resume-gold);
+}
+
+/* Navy button for the project links. */
+.btn-resume {
+    color: #FFFFFF;
+    background-color: var(--resume-navy);
+    border-color: var(--resume-navy);
+}
+
+/* Gold button while the pointer is on it or it has keyboard focus. */
+.btn-resume:hover,
+.btn-resume:focus {
+    color: var(--resume-navy);
+    background-color: var(--resume-gold);
+    border-color: var(--resume-gold);
+}
+
+/* Spaces out the items in the skills lists. */
+.skills-list li {
+    margin: 0px 0px 6px 0px;
+}
+
+/* ----- Jobs and education (class) ----- */
+
+/* Space between each job or school. */
+.job {
+    margin: 0px 0px 28px 0px;
+}
+
+/* The location and dates line under each job title. */
+.job-meta {
+    color: #4A5568;
+    font-style: italic;
+    margin: 0px 0px 8px 0px;
+}
+
+/* Spaces out the contact lines. */
+.contact-list li {
+    margin: 0px 0px 8px 0px;
+}
+
+/* ----- Footer (class) ----- */
+
+/* Navy footer to frame the page with the header. */
+.resume-footer {
+    background-color: var(--resume-navy);
+    color: #FFFFFF;
+}
+
+/* White link in the footer. */
+.resume-footer a {
+    color: #FFFFFF;
+}
+
+/* ----- Tablet and larger (media query) ----- */
+
+/* At 768 pixels and wider the header gets extra room above and below. */
+@media (min-width: 768px) {
+    .resume-header .container {
+        padding-top: 4rem !important;
+        padding-bottom: 4rem !important;
+    }
+}
