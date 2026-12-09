@@ -12,7 +12,7 @@
 /* Stores the site colors in one place so they can be changed in one line. */
 :root {
     --resume-navy: #14213D;
-    --resume-gold: #B7791F;
+    --resume-gold: #D69E2E;
     --resume-light: #F4F6FA;
 }
 
@@ -116,6 +116,14 @@ h2 {
 /* White link in the footer. */
 .resume-footer a {
     color: #FFFFFF;
+}
+
+/* ----- Links (element) ----- */
+
+/* Darker blue for links in the page content so they pass contrast on the
+   light gray sections. Buttons keep their own colors. */
+main a:not(.btn) {
+    color: #0A58CA;
 }
 
 /* ----- Tablet and larger (media query) ----- */
