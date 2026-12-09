@@ -10,3 +10,10 @@ My online resume, built with Bootstrap 5 and published with GitHub Pages. It has
 ## Live Site
 
 https://yourlocaldundee.github.io/resume/
+
+## Projects
+
+- [Artisan Academy](https://ozarktechwebdev.com/fall26/josephm/final/)
+- [Pawfect Pet Care](https://ozarktechwebdev.com/fall26/josephm/pawfectpetcare/)
+- [SeaBubbles Hawaii](https://yourlocaldundee.github.io/Starter-SeaBubbles-Hawaii-Dive-in-with-Flexbox/)
+- [Ozarks Zombie Survival Guide](https://yourlocaldundee.github.io/zombie-guide/)
