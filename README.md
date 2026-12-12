@@ -18,7 +18,7 @@ https://yourlocaldundee.github.io/resume/
 - [SeaBubbles Hawaii](https://yourlocaldundee.github.io/Starter-SeaBubbles-Hawaii-Dive-in-with-Flexbox/), a responsive Flexbox layout
 - [Ozarks Zombie Survival Guide](https://yourlocaldundee.github.io/zombie-guide/), a semantic HTML page
 - [potHole](https://github.com/YourLocalDundee/potHole), a dispensary price comparison app with a Rust core
-- [Unified Media](https://github.com/YourLocalDundee/unified-media), a self-hosted media server
+- [Unified Media](https://github.com/YourLocalDundee/unified-media), a self-hosted media server, and its [Rust rewrite](https://github.com/YourLocalDundee/unified-media-rs)
 
 ## Built With
 

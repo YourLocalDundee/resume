@@ -20,7 +20,7 @@
 
     <!-- Bootstrap navbar: sticky to the top, links scroll to each section,
          collapses into a menu button on phones -->
-    <nav class="navbar navbar-expand-md navbar-dark sticky-top resume-nav" id="mainNav" aria-label="Main">
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top resume-nav" id="mainNav" aria-label="Main">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#top">Joseph Medeiros</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
@@ -31,10 +31,10 @@
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
                     <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
                     <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
             </div>
@@ -61,7 +61,7 @@
                     <div class="col-12 col-lg-8">
                         <p>I am a first-generation college student at Ozarks Technical Community College in Springfield, Missouri, working on an Associate degree in Computer Science, with a 3.9 GPA.</p>
                         <p>I have been teaching myself to program since I was 14, starting with C++ and Visual Basic. The first thing I made was a copy of Space Invaders. Since then I have learned Java, HTML, CSS, C#, Linux and bash, and I run my own home server.</p>
-                        <p>After OTC I plan to transfer to Missouri State University for a dual degree in Computer Science and Quantum Computing, then go on to a PhD track in quantum computing. I want to use quantum computing to change the world and affect other people's lives.</p>
+                        <p>After OTC I plan to transfer to Missouri State University for a dual degree in Computer Science and Quantum Computing, then go on to a PhD track in quantum computing. I want to use quantum computing to make a positive difference in people's lives.</p>
                     </div>
                     <div class="col-12 col-lg-4">
                         <div class="card h-100 shadow-sm glance-card">
@@ -129,8 +129,33 @@
             </div>
         </section>
 
+        <!-- Certifications earned -->
+        <section id="certifications" class="py-5">
+            <div class="container">
+                <h2 class="mb-4">Certifications</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <article class="card h-100 shadow-sm cert-card">
+                            <div class="card-body">
+                                <h3 class="h5 mb-1">Information Technology Specialist in HTML and CSS</h3>
+                                <p class="job-meta">Certiport, Pearson VUE &middot; December 2026</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="card h-100 shadow-sm cert-card">
+                            <div class="card-body">
+                                <h3 class="h5 mb-1">Information Technology Specialist in Databases</h3>
+                                <p class="job-meta">Certiport, Pearson VUE &middot; December 2026</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Projects: class and personal projects, each with a link -->
-        <section id="projects" class="py-5">
+        <section id="projects" class="py-5 section-alt">
             <div class="container">
                 <h2 class="mb-4">Projects</h2>
                 <div class="row g-4">
@@ -139,6 +164,7 @@
                             <div class="card-body d-flex flex-column">
                                 <h3 class="card-title h5">Artisan Academy</h3>
                                 <p class="card-text">A multi-page website for a real client, a construction trade training academy in Springfield. I built it with HTML and my own CSS, mobile first, and planned it with the client through two interviews and a wireframe.</p>
+                                <p class="card-text">The client sent 60 iPhone photos in HEIC, a format browsers cannot show, so I converted them to web-sized JPGs and stripped the GPS location data from each one before they went on the site.</p>
                                 <a href="https://yourlocaldundee.github.io/artisan-academy/" class="btn btn-resume mt-auto">View the Artisan Academy website</a>
                             </div>
                         </article>
@@ -157,6 +183,7 @@
                             <div class="card-body d-flex flex-column">
                                 <h3 class="card-title h5">SeaBubbles Hawaii</h3>
                                 <p class="card-text">A dive company website where I built the responsive layout with CSS Flexbox. The cards go from one per row on a phone to two at 768 pixels and four at 992 pixels.</p>
+                                <p class="card-text">At first my media queries did nothing because the rule inside them targeted the wrong selector. Pointing it at the same .course-card selector as the base rule fixed it and taught me that a media query only changes a rule that already exists.</p>
                                 <a href="https://yourlocaldundee.github.io/Starter-SeaBubbles-Hawaii-Dive-in-with-Flexbox/" class="btn btn-resume mt-auto">View the SeaBubbles Hawaii website</a>
                             </div>
                         </article>
@@ -175,6 +202,7 @@
                             <div class="card-body d-flex flex-column">
                                 <h3 class="card-title h5">potHole</h3>
                                 <p class="card-text">A personal project with a Rust core that compares dispensary menu prices across an area on a map. It pulls menus from Dutchie, Weedmaps, Jane and Leafly, adds drive times and state limits, and runs the same Rust search on my home server and inside the Android app.</p>
+                                <p class="card-text">Leafly answers only one request every 0.7 seconds from each address, which made reading its menus for the whole country take almost 5 hours. I added a second fetch lane through my server's existing VPN connection, which cut that from 289 minutes to 132 with no refused requests.</p>
                                 <a href="https://github.com/YourLocalDundee/potHole" class="btn btn-resume mt-auto">View the potHole code on GitHub</a>
                             </div>
                         </article>
@@ -183,8 +211,10 @@
                         <article class="card h-100 shadow-sm project-card">
                             <div class="card-body d-flex flex-column">
                                 <h3 class="card-title h5">Unified Media</h3>
-                                <p class="card-text">A self-hosted media server I built in TypeScript with Next.js and run at home, with its own sign-in, live HLS transcoding, subtitles and watch parties over WebSockets. I am now rewriting its server side in Rust, and three of its services are complete.</p>
+                                <p class="card-text">A self-hosted media server I built in TypeScript with Next.js and run at home, with its own sign-in, live HLS transcoding, subtitles and watch parties over WebSockets. I am now rewriting it in Rust, with the indexer, automation and media services and most of the API complete.</p>
+                                <p class="card-text">My Rust port of the TV grab ran only one of the three searches the original uses for season and story-arc packs. I traced it to a scope label that was stored and passed through six files but never checked, then ported the two missing searches with the original's matching rules.</p>
                                 <a href="https://github.com/YourLocalDundee/unified-media" class="btn btn-resume mt-auto">View the Unified Media code on GitHub</a>
+                                <a href="https://github.com/YourLocalDundee/unified-media-rs" class="btn btn-resume mt-2">View the Rust rewrite on GitHub</a>
                             </div>
                         </article>
                     </div>
@@ -193,7 +223,7 @@
         </section>
 
         <!-- Work experience, most recent first -->
-        <section id="experience" class="py-5 section-alt">
+        <section id="experience" class="py-5">
             <div class="container">
                 <h2 class="mb-4">Experience</h2>
                 <div class="row g-4">
@@ -274,7 +304,7 @@
         </section>
 
         <!-- Education and honors -->
-        <section id="education" class="py-5">
+        <section id="education" class="py-5 section-alt">
             <div class="container">
                 <h2 class="mb-4">Education</h2>
                 <div class="row g-4">
@@ -300,31 +330,6 @@
                                 <ul>
                                     <li>Selected for and took part in NASA Community College Aerospace Scholars</li>
                                 </ul>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Certifications earned -->
-        <section id="certifications" class="py-5 section-alt">
-            <div class="container">
-                <h2 class="mb-4">Certifications</h2>
-                <div class="row g-4">
-                    <div class="col-12 col-md-6">
-                        <article class="card h-100 shadow-sm cert-card">
-                            <div class="card-body">
-                                <h3 class="h5 mb-1">Information Technology Specialist in HTML and CSS</h3>
-                                <p class="job-meta">Certiport, Pearson VUE &middot; December 2026</p>
-                            </div>
-                        </article>
-                    </div>
-                    <div class="col-12 col-md-6">
-                        <article class="card h-100 shadow-sm cert-card">
-                            <div class="card-body">
-                                <h3 class="h5 mb-1">Information Technology Specialist in Databases</h3>
-                                <p class="job-meta">Certiport, Pearson VUE &middot; December 2026</p>
                             </div>
                         </article>
                     </div>
