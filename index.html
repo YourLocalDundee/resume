@@ -120,7 +120,26 @@
                                     <li>Git and GitHub</li>
                                     <li>Linux and bash</li>
                                     <li>Docker</li>
+                                    <li>Blender scripting</li>
                                     <li>Self-hosted home server with a VPN, firewall, single sign-on and monitoring</li>
+                                    <li>Security audits of my own code for path traversal and access control flaws</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm skill-card">
+                            <div class="card-body">
+                                <h3 class="card-title h5">AI and Machine Learning</h3>
+                                <ul class="skills-list">
+                                    <li>ComfyUI</li>
+                                    <li>FLUX 3 Image Klein, FLUX.2-dev, Qwen-Image-2.1 and SDXL with ControlNet</li>
+                                    <li>Hunyuan3D 2.1 and TRELLIS.2 image-to-3D</li>
+                                    <li>Qwen3-TTS and Chatterbox voice models</li>
+                                    <li>faster-whisper</li>
+                                    <li>llama.cpp with quantized GGUF models</li>
+                                    <li>CUDA on an RTX 5080</li>
+                                    <li>Claude and ChatGPT</li>
                                 </ul>
                             </div>
                         </article>
@@ -165,6 +184,8 @@
                                 <h3 class="card-title h5">Unified Media</h3>
                                 <p class="card-text">A self-hosted media server I built in TypeScript with Next.js and run at home, with its own sign-in, live HLS transcoding, subtitles and watch parties over WebSockets. I am now rewriting it in Rust, with the indexer, automation and media services and most of the API complete.</p>
                                 <p class="card-text">My Rust port of the TV grab ran only one of the three searches the original uses for season and story-arc packs. I traced it to a scope label that was stored and passed through six files but never checked, then ported the two missing searches with the original's matching rules.</p>
+                                <p class="card-text">I ran a security audit of the TypeScript version that found a path traversal flaw in its HLS serving, then fixed the access control problems it turned up, including missing ownership checks on request progress and job results, and gated admin access by network.</p>
+                                <p class="card-text">In the Rust rewrite I built HLS serving so path traversal cannot happen by design, with every part of a file path parsed from an allowlist instead of taken from the request, and closed the same class of bug in the download client proxy with tests.</p>
                                 <a href="https://github.com/YourLocalDundee/unified-media" class="btn btn-resume mt-auto">View the Unified Media code on GitHub</a>
                                 <a href="https://github.com/YourLocalDundee/unified-media-rs" class="btn btn-resume mt-2">View the Rust rewrite on GitHub</a>
                             </div>
@@ -177,6 +198,17 @@
                                 <p class="card-text">A personal project with a Rust core that compares dispensary menu prices across an area on a map. It pulls menus from Dutchie, Weedmaps, Jane and Leafly, adds drive times and state limits, and runs the same Rust search on my home server and inside the Android app.</p>
                                 <p class="card-text">Leafly answers only one request every 0.7 seconds from each address, which made reading its menus for the whole country take almost 5 hours. I added a second fetch lane through my server's existing VPN connection, which cut that from 289 minutes to 132 with no refused requests.</p>
                                 <a href="https://github.com/YourLocalDundee/potHole" class="btn btn-resume mt-auto">View the potHole code on GitHub</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="card h-100 shadow-sm project-card">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Local AI Model Pipelines</h3>
+                                <p class="card-text">For a Custom Robo (GameCube) mod, I built a pipeline on my own RTX 5080 that turns AI pictures into game-ready 3D models. ComfyUI with FLUX 3 Image Klein makes the concept art, Pixal3D and TRELLIS.2 turn it into a 3D model, and headless Blender scripts cut a 699,862 triangle model down to 3,300 triangles so it fits a robo's body slot on the game's existing skeleton.</p>
+                                <p class="card-text">I ran model shoot-outs to pick each step. I compared FLUX 3 Klein, FLUX.2-dev, Qwen-Image-2.1 and SDXL with a depth ControlNet for the pictures, and Hunyuan3D 2.1 against TRELLIS.2 for the 3D models. FLUX 3 Klein won on realism at about 6 seconds an image, and TRELLIS.2 made a model in about 60 seconds without running out of memory.</p>
+                                <p class="card-text">I compared Qwen3-TTS and Chatterbox for cloning my own voice, and scored both with Microsoft's WavLM speaker model instead of Chatterbox's own encoder so the comparison was fair. I also set up a fine-tuning script for Qwen3-TTS.</p>
+                                <p class="card-text">I ran faster-whisper large-v3 on my GPU to transcribe and translate a library of research videos at about 130 times real time, and served quantized Qwen3.6 27B and 35B models locally with llama.cpp.</p>
                             </div>
                         </article>
                     </div>
@@ -234,9 +266,13 @@
                             <div class="card-body">
                                 <h3 class="h5 mb-1">AP Security, Walmart</h3>
                                 <p class="job-meta">Springfield, MO &middot; October 2026 to Present</p>
+
                                 <ul>
+
                                     <li>Watch for theft and safety issues in the store, which builds the careful observation and attention to detail that research depends on.</li>
+
                                     <li>Report what I see clearly and accurately, the same habit I use when documenting code and results.</li>
+
                                 </ul>
                             </div>
                         </article>
